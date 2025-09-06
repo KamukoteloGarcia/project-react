@@ -1,0 +1,30 @@
+.header{
+    background-color: #000;
+ border-bottom: 2px solid #f44326;
+ height: 68px;
+ position: fixed;
+ width: 100%;
+ display: flex;
+ font-size: 1.5rem;
+ align-items: center;
+ justify-content: space-around ;
+ top: 0;
+}
+
+.header span{
+    font-size: 2rem;
+    color: #71c1c7;
+    font-weight: 500;
+}
+
+.header a{
+    text-decoration: none;
+    color: #fff;
+    padding-inline: 0.5rem;
+    font-size: 1rem;
+}
+header a:hover{
+    cursor: pointer;
+    color: #71c1c7;
+    
+}

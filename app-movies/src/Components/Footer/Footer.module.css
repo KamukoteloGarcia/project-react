@@ -1,0 +1,17 @@
+.footer{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    color: #fff;
+    border-bottom: 2px solid #f44336;
+    padding-block: 0.5rem;
+    width: 100%;
+
+
+}
+.footer h2{
+    font-size: 01rem;
+    font-weight: 500;
+}
